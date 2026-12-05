@@ -60,7 +60,7 @@
 
 <!-- 这一节由 .github/workflows/update-recent.yml 每天自动生成，手改会被覆盖；规则见 scripts/update_recent.py -->
 <!-- recent:start -->
-- `12-02` [lark-coding-agent-bridge](https://github.com/mirsery/lark-coding-agent-bridge) · Skill 索引按目录分组、相对路径，说明截断收到 160 字
+- `12-05` [lark-coding-agent-bridge](https://github.com/mirsery/lark-coding-agent-bridge) · 精炼——合并和过时直接改写草稿里的原条目，并参照人工维护的笔记索引
 - `11-25` [GlossType](https://github.com/mirsery/GlossType) · Make lm-tatoeba 一条命令用 Tatoeba 例句生成 4 阶语言模型
 - `10-22` [wristlab](https://github.com/mirsery/wristlab) · Send an opt-in morning brief notification
 - `10-14` [博客](https://mirsery.github.io) · [转载笔记：Anthropic 重设计源码管理，AI 编码之后的工程瓶颈](https://mirsery.github.io/2026/10/14/git/anthropic-redesigning-source-control/)
