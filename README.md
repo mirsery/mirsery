@@ -60,7 +60,7 @@
 
 <!-- 这一节由 .github/workflows/update-recent.yml 每天自动生成，手改会被覆盖；规则见 scripts/update_recent.py -->
 <!-- recent:start -->
-- `12-14` [lark-coding-agent-bridge](https://github.com/mirsery/lark-coding-agent-bridge) · 项目卡片加「归档」按钮，全部完成满 1 天自动从看板隐藏
+- `12-15` [lark-coding-agent-bridge](https://github.com/mirsery/lark-coding-agent-bridge) · 没报台账的轮次沿用本会话的任务台账
 - `11-25` [GlossType](https://github.com/mirsery/GlossType) · Make lm-tatoeba 一条命令用 Tatoeba 例句生成 4 阶语言模型
 - `10-22` [wristlab](https://github.com/mirsery/wristlab) · Send an opt-in morning brief notification
 - `10-14` [博客](https://mirsery.github.io) · [转载笔记：Anthropic 重设计源码管理，AI 编码之后的工程瓶颈](https://mirsery.github.io/2026/10/14/git/anthropic-redesigning-source-control/)
