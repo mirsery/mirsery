@@ -60,7 +60,7 @@
 
 <!-- 这一节由 .github/workflows/update-recent.yml 每天自动生成，手改会被覆盖；规则见 scripts/update_recent.py -->
 <!-- recent:start -->
-- `12-19` [lark-coding-agent-bridge](https://github.com/mirsery/lark-coding-agent-bridge) · 挑会话先排序，内容太少的会话直接标为已读
+- `12-21` [lark-coding-agent-bridge](https://github.com/mirsery/lark-coding-agent-bridge) · 确认卡片合并后在同一张卡上做合并后刷新，失败可点「重试刷新」
 - `11-25` [GlossType](https://github.com/mirsery/GlossType) · Make lm-tatoeba 一条命令用 Tatoeba 例句生成 4 阶语言模型
 - `10-22` [wristlab](https://github.com/mirsery/wristlab) · Send an opt-in morning brief notification
 - `10-14` [博客](https://mirsery.github.io) · [转载笔记：Anthropic 重设计源码管理，AI 编码之后的工程瓶颈](https://mirsery.github.io/2026/10/14/git/anthropic-redesigning-source-control/)
