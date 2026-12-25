@@ -60,7 +60,7 @@
 
 <!-- 这一节由 .github/workflows/update-recent.yml 每天自动生成，手改会被覆盖；规则见 scripts/update_recent.py -->
 <!-- recent:start -->
-- `12-24` [lark-coding-agent-bridge](https://github.com/mirsery/lark-coding-agent-bridge) · Artifact 和 claude.ai 连接器改为按需加载，少占开场上下文（CFG-03）
+- `12-25` [lark-coding-agent-bridge](https://github.com/mirsery/lark-coding-agent-bridge) · 控制台可以新增、编辑、检查和删除编译机（BOARD-07）
 - `11-25` [GlossType](https://github.com/mirsery/GlossType) · Make lm-tatoeba 一条命令用 Tatoeba 例句生成 4 阶语言模型
 - `10-22` [wristlab](https://github.com/mirsery/wristlab) · Send an opt-in morning brief notification
 - `10-14` [博客](https://mirsery.github.io) · [转载笔记：Anthropic 重设计源码管理，AI 编码之后的工程瓶颈](https://mirsery.github.io/2026/10/14/git/anthropic-redesigning-source-control/)
