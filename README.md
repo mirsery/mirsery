@@ -60,11 +60,11 @@
 
 <!-- 这一节由 .github/workflows/update-recent.yml 每天自动生成，手改会被覆盖；规则见 scripts/update_recent.py -->
 <!-- recent:start -->
-- `12-30` [lark-coding-agent-bridge](https://github.com/mirsery/lark-coding-agent-bridge) · 群话题里 @ bot 就能补进当前任务，不看是不是发起人
-- `11-25` [GlossType](https://github.com/mirsery/GlossType) · Make lm-tatoeba 一条命令用 Tatoeba 例句生成 4 阶语言模型
-- `10-22` [wristlab](https://github.com/mirsery/wristlab) · Send an opt-in morning brief notification
-- `10-14` [博客](https://mirsery.github.io) · [转载笔记：Anthropic 重设计源码管理，AI 编码之后的工程瓶颈](https://mirsery.github.io/2026/10/14/git/anthropic-redesigning-source-control/)
-- `10-05` [claude-dracula-theme](https://github.com/mirsery/claude-dracula-theme) · Claude Code CLI 的 Dracula 自定义主题与 README
+- `2026-12-30` [lark-coding-agent-bridge](https://github.com/mirsery/lark-coding-agent-bridge) · 群话题里 @ bot 就能补进当前任务，不看是不是发起人
+- `2026-11-25` [GlossType](https://github.com/mirsery/GlossType) · Make lm-tatoeba 一条命令用 Tatoeba 例句生成 4 阶语言模型
+- `2026-10-22` [wristlab](https://github.com/mirsery/wristlab) · Send an opt-in morning brief notification
+- `2026-10-14` [博客](https://mirsery.github.io) · [转载笔记：Anthropic 重设计源码管理，AI 编码之后的工程瓶颈](https://mirsery.github.io/2026/10/14/git/anthropic-redesigning-source-control/)
+- `2026-10-05` [claude-dracula-theme](https://github.com/mirsery/claude-dracula-theme) · Claude Code CLI 的 Dracula 自定义主题与 README
 <!-- recent:end -->
 
 <sub>每天自动更新：公开仓库最近的新功能，以及博客新文章。</sub>
